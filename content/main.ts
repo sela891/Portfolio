@@ -5,7 +5,7 @@ export const attributes = {
       link: '/#portfolio',
       text: 'Portfolio',
     },
-    heading: "I'm Paco Cu, and I create",
+    heading: "I'm Laetitia, and I create",
     image: '/img/hero.jpeg',
     secondButton: { icon: 'whatsapp', link: '/#about', text: 'About me' },
     social: {
@@ -14,15 +14,15 @@ export const attributes = {
       linkedin: { link: 'https://linkedin.com', show: true },
     },
     typed: [
-      { text: 'fast websites.' },
-      { text: 'beautiful logos.' },
-      { text: 'great experiences.' },
+      { text: 'fast websites' },
+      { text: 'beautiful logos' },
+      { text: 'great experiences' },
     ],
   },
   about: {
     heading: 'Who am I?',
     image: '/img/about.jpeg',
-    text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vel dapibus mi, sit amet consequat leo. Integer non dolor non elit sodales consequat. Integer tempor sollicitudin massa, vel sollicitudin ante dictum eu.\n',
+    text: 'Hi, my name is Laetitia and I am currently learning to become a full-stack developer, with a strong focus on modern web technologies including HTML, CSS, JavaScript, Node.js, Next.js, React, and PostgreSQL. I enjoy building both the front-end and back-end of applications and continuously improving my skills through hands-on projects and learning. I’m on track to graduate in nine months and excited to apply my knowledge to real-world challenges and grow as a developer.\n',
   },
   features: [
     {
