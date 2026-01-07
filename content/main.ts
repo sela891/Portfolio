@@ -9,9 +9,10 @@ export const attributes = {
     image: '/img/hero.jpeg',
     secondButton: { icon: 'whatsapp', link: '/#about', text: 'About me' },
     social: {
-      facebook: { link: 'https://facebook.com', show: true },
-      instagram: { link: 'https://instagram.com', show: true },
-      linkedin: { link: 'https://linkedin.com', show: true },
+      linkedin: {
+        link: 'https://www.linkedin.com/in/laetitia-fischer-sengseis-1a6693180/',
+        show: true,
+      },
     },
     typed: [
       { text: 'fast websites' },
@@ -82,5 +83,5 @@ export const attributes = {
     ],
     title: 'My work',
   },
-  footer: { text: '© John Doe' },
+  footer: { text: '© Laetitia Fischer-Sengseis' },
 };
