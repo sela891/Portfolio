@@ -52,24 +52,6 @@ export default function Hero({ data }: Props) {
           </Link>
         </div>
         <div className="hero__social flex justify-center py-3">
-          {social.facebook.show && (
-            <Link
-              href={social.facebook.link}
-              target="_blank"
-              className="mx-2 px-1 text-xl hover:bg-gray-800 rounded-lg"
-            >
-              <i className="mdi mdi-facebook" />
-            </Link>
-          )}
-          {social.instagram.show && (
-            <Link
-              href={social.instagram.link}
-              target="_blank"
-              className="mx-2 px-1 text-xl hover:bg-gray-800 rounded-lg"
-            >
-              <i className="mdi mdi-instagram" />
-            </Link>
-          )}
           {social.linkedin.show && (
             <Link
               href={social.linkedin.link}
